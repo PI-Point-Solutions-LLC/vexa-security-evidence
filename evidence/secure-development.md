@@ -1,6 +1,6 @@
 # Secure Software Development Evidence
 
-Reviewed: 2026-08-21
+Reviewed: 2026-12-08
 
 VE×A uses NIST SP 800-218 SSDF 1.1 as the primary secure-development reference. The mapping below states current evidence without asserting formal conformity or certification.
 
@@ -25,3 +25,11 @@ A security-relevant release should retain, as applicable:
 - an explicit list of deferred risks and owners.
 
 Full logs remain restricted because they can expose private architecture, provider identifiers, and control details. Public records contain only sanitized aggregate outcomes.
+
+## Automated verification in operation (2026-12-08)
+
+- Source-control protection on the mainline requires the automated checks to pass and be current before merge, prevents force-push and deletion, applies to administrators, and keeps a linear history.
+- Every change runs lint, the full automated test suite and a production build; changes to deployable workers are also validated for packaging.
+- Every database migration is replayed into a throwaway local database and the database test suite is run on every change, without connecting to any hosted environment.
+- A scheduled weekly check verifies that recovery-related execution switches remain fail-closed and that focused recovery failure contracts pass.
+- On 2026-12-08 the full automated suite was executed against current mainline source: 468 test files, 4,724 tests, all passing. Full logs are restricted.
