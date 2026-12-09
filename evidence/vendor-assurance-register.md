@@ -14,3 +14,5 @@ VE×A maintains a detailed private inventory of service providers, data processo
 | Development and software supply chain | Protect source, builds, dependencies, and releases | IMPLEMENTED — VALIDATION CONTINUING | Continuous dependency and access assurance |
 
 Detailed provider names, account identifiers, contractual terms, capability inventories, credentials, topology, findings, and remediation records remain restricted. A provider is not treated as approved merely because an account or credential exists.
+
+Update 2026-12-08: third-party data-provider enablement is gated by a licensing registry. A provider whose licensing review is incomplete remains disabled, and the hold is lifted only by an authorized administrator with a second factor and a recorded written authorization. The register's review date above is unchanged; the other classes were not re-reviewed in this update.
